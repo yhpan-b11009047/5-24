@@ -73,7 +73,7 @@ def main():
         try:
             cmd = input("> ")
         except (KeyboardInterrupt, EOFError):
-            # 防止使用者用 Ctrl+C 結束程式時沒存到檔案
+            # 防止使用者用       Ctrl+C 結束程式時沒存到檔案
             tracker.save()
             break
             
