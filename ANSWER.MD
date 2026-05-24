@@ -11,7 +11,7 @@
 ## 一、 原始碼分析報告 (Static Analysis) (20%)
 
 ### 變數與邏輯對照表
-
+ffff
 | 原始變數名稱 | 代表意義 (Business Logic) | 建議修正名稱 |
 |---|---|---|
 | Q1 a (in p_proc) | 分解後的輸入字串 | split_text |
