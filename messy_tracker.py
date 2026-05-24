@@ -52,7 +52,7 @@ class Tracker:
 
 def main():
     tracker = Tracker()
-    print("Welcome to System v0.1 Build 2026")
+    print(" Welcome to System v0.1 Build 2026")
     
     while True:
         cmd = input("> ")
